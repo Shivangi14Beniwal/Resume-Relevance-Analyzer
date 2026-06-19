@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #dde2e5;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(95, 168, 160, 0.35);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #242a2f;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #30373d;
+}
+
+/* Visible keyboard focus, kept subtle but unmistakable */
+:focus-visible {
+  outline: 2px solid #8fd4cb;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.glass-panel {
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.045),
+    rgba(255, 255, 255, 0.015)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.text-gradient-mist {
+  background: linear-gradient(120deg, #f2f4f5 0%, #c7cdd2 60%, #9aa3a9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
